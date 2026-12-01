@@ -48,3 +48,8 @@
 }
 
 #product-dialog .measure-choice[hidden]{display:none}
+
+#modalities .modality-v3 { cursor: pointer; }
+@media (max-width:760px) {
+  #pref-size option { font-size:14px; }
+}

@@ -38,3 +38,11 @@
   size.addEventListener('change', syncMeasure);
   syncMeasure();
 })();
+
+
+document.getElementById('modalities').addEventListener('click', (event) => {
+  if (event.target.closest('button, a, input, select') || window.getSelection().toString()) return;
+  const card = event.target.closest('.modality-v3');
+  const trigger = card?.querySelector('[data-mode]');
+  if (trigger) showProduct(trigger.dataset.mode);
+});
