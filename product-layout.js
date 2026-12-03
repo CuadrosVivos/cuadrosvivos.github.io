@@ -16,7 +16,7 @@
   measure.append(preferences.querySelector('.eyebrow'), size.closest('label'),
     document.getElementById('special-size-label'), price);
   measure.querySelector('.eyebrow').textContent = 'Elegí tu medida';
-  information.prepend(preferences);
+  information.prepend(document.getElementById('product-description'), document.getElementById('delivery-note'), preferences);
   layout.prepend(heading, measure);
 
   const mobilePicker = document.createElement('div');
