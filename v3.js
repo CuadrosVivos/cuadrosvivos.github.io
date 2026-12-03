@@ -58,7 +58,7 @@ $$('[data-workshop-detail]').forEach(b=>b.addEventListener('click',()=>{const w=
 $$('.workshop-gallery').forEach(b=>b.addEventListener('click',()=>openPhoto(photos('taller'),'Galería de talleres')));
 let workshopPaused=false;
 $('#workshop-pause').addEventListener('click',()=>{workshopPaused=!workshopPaused;$('#workshop-pause').textContent=workshopPaused?'Reanudar fondo ▶':'Pausar fondo Ⅱ';$('#workshop-pause').setAttribute('aria-pressed',String(workshopPaused));$('#talleres').classList.toggle('background-paused',workshopPaused)});
-setInterval(()=>{const r=$('#talleres').getBoundingClientRect();if(!workshopPaused&&!heroPaused&&!prefersStill.matches&&!document.hidden&&!navigator.connection?.saveData&&!$('dialog[open]')&&r.bottom>0&&r.top<innerHeight)workshopSlide((workshopIndex+1)%workshopImages.length)},4500);
+setInterval(()=>{const r=$('#talleres').getBoundingClientRect();if(!$('#talleres').classList.contains('has-workshop-video')&&!workshopPaused&&!heroPaused&&!prefersStill.matches&&!document.hidden&&!navigator.connection?.saveData&&!$('dialog[open]')&&r.bottom>0&&r.top<innerHeight)workshopSlide((workshopIndex+1)%workshopImages.length)},4500);
 // Touch navigation in the full gallery without shifting the underlying page.
 let galleryTouch=0;$('#photo-large').addEventListener('touchstart',e=>{galleryTouch=e.changedTouches[0].clientX},{passive:true});$('#photo-large').addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-galleryTouch;if(Math.abs(dx)>45){photoIndex=(photoIndex+(dx<0?1:-1)+photoList.length)%photoList.length;updatePhoto()}},{passive:true});
 

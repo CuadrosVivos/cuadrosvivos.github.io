@@ -1,0 +1,7 @@
+
+#talleres.has-workshop-video .workshop-backdrop > img { display:none; }
+#talleres .workshop-background-video {
+  display:block; width:100%; height:100%; object-fit:cover;
+  object-position:center; filter:saturate(.95);
+}
+#talleres.has-workshop-video #workshop-dots { display:none; }
