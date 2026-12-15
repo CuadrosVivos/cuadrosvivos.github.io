@@ -1,0 +1,4 @@
+.site-header .header-guide{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;flex-shrink:0;border:1px solid rgba(216,194,126,.55);border-radius:6px;padding:9px 12px;font:12px/1.2 Arial,sans-serif;color:#e2d39f;background:rgba(216,194,126,.055)}.site-header .header-guide:hover{background:rgba(216,194,126,.13)}
+@media(max-width:1100px) and (min-width:761px){.site-header{gap:10px;padding-inline:3%}.site-header .header-guide{font-size:11px;padding:9px}}
+@media(max-width:760px){.site-header{gap:7px;padding-inline:3%}.site-header .header-guide{font-size:10px;padding:8px}.site-header .selection-link{margin-left:auto}.site-header .brand{font-size:16px}}
+@media(max-width:350px){.site-header{gap:5px}.site-header .brand{font-size:14px}.site-header .header-guide{font-size:9px;padding:8px 6px}.site-header .selection-link{font-size:8px}.site-header .menu-toggle{padding:3px}}
