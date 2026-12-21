@@ -15,7 +15,7 @@ function sizeLabel(s){return `${s.width} × ${s.height} cm · ${s.orientation}${
 function sizeOptionLabel(size) {
   if (!matchMedia('(max-width:760px)').matches) return sizeLabel(size);
   return size.quantity === 3
-    ? '3 paneles de ' + size.width + '×' + size.height + ' · Sin marco'
+    ? '3 paneles de ' + size.width + '×' + size.height + ' · Con marco pequeño'
     : size.width + '×' + size.height + ' · ' + size.orientation;
 }
 function sizeValue(){const value=$('#pref-size').value;if(value==='special')return $('#special-size').value.trim()||'Medida especial a coordinar';const s=CATALOG.sizes[Number(value)];return value!==''&&s?sizeLabel(s):''}

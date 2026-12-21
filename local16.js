@@ -1,7 +1,7 @@
 'use strict';
 // Local draft: presentation text and gallery navigation, reviewed before publication.
 const referenceNote='Imágenes de referencia del trabajo artesanal. Cada pieza puede variar. Consultar stock de colores y tamaños disponibles.';
-const panelNote='Combiná paneles de 30 × 30 cm en vertical, horizontal o creando distintas formas. Podés colocarlos juntos o separados; para formar una pared viva continua, elegí preferentemente la opción sin marco.';
+const panelNote='Combiná paneles de 30 × 30 cm en vertical, horizontal o creando distintas formas. Podés colocarlos juntos o separados; para formar una pared viva continua, elegí preferentemente la opción con marco pequeño.';
 function updatePieceCaption(){const note=document.querySelector('.product-gallery>.image-caption');if(!note)return;note.textContent=activeProduct?.featured?(activeProduct.photoCaption||'La foto corresponde a la pieza disponible. Consultame si querés una propuesta personalizada.'):(document.querySelector('#product-main').getAttribute('src')===CATALOG.panelImage?panelNote:referenceNote);}
 const setImageBeforeLocal=setProductImage;
 setProductImage=function(src){setImageBeforeLocal(src);updatePieceCaption();};
